@@ -1,5 +1,9 @@
 # GraphDB Azure Terraform Module Changelog
 
+## 4.0.0
+
+* Fixed GDB config overrides template hardcoding `graphdb.audit.log.enabled=true` regardless of `graphdb_audit_log_enabled` value
+
 ## 3.5.1
 
 * Updated GraphDB default version to [11.5.3](https://graphdb.ontotext.com/documentation/11.5/release-notes.html#graphdb-11-5-3)
